@@ -18,16 +18,16 @@
   <rect x="0.5" y="0.5" width="859" height="249" rx="12" fill="#0d1117" stroke="#30363d"/>
   <rect x="0.5" y="0.5" width="859" height="3" rx="1.5" fill="url(#accent)"/>
   <text x="24" y="36" class="title">Actividad en GitHub</text>
-  <g class="fade" style="animation-delay:0.00s"><text x="24" y="84" class="value">2127</text><text x="24" y="104" class="label">Contribuciones (12 meses)</text></g>
-  <g class="fade" style="animation-delay:0.12s"><text x="227" y="84" class="value">18 d</text><text x="227" y="104" class="label">Racha actual</text></g>
-  <g class="fade" style="animation-delay:0.24s"><text x="430" y="84" class="value">18 d</text><text x="430" y="104" class="label">Racha más larga</text></g>
+  <g class="fade" style="animation-delay:0.00s"><text x="24" y="84" class="value">2182</text><text x="24" y="104" class="label">Contribuciones (12 meses)</text></g>
+  <g class="fade" style="animation-delay:0.12s"><text x="227" y="84" class="value">19 d</text><text x="227" y="104" class="label">Racha actual</text></g>
+  <g class="fade" style="animation-delay:0.24s"><text x="430" y="84" class="value">19 d</text><text x="430" y="104" class="label">Racha más larga</text></g>
   <g class="fade" style="animation-delay:0.36s"><text x="633" y="84" class="value">8</text><text x="633" y="104" class="label">Repos públicos</text></g>
   <rect class="bar" style="animation-delay:0.000s" x="25.5" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
   <rect class="bar" style="animation-delay:0.012s" x="41.1" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
   <rect class="bar" style="animation-delay:0.024s" x="56.7" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
   <rect class="bar" style="animation-delay:0.036s" x="72.3" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
   <rect class="bar" style="animation-delay:0.048s" x="88.0" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
-  <rect class="bar" style="animation-delay:0.060s" x="103.6" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.37"/>
+  <rect class="bar" style="animation-delay:0.060s" x="103.6" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.36"/>
   <rect class="bar" style="animation-delay:0.072s" x="119.2" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.36"/>
   <rect class="bar" style="animation-delay:0.084s" x="134.8" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
   <rect class="bar" style="animation-delay:0.096s" x="150.4" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
@@ -51,29 +51,29 @@
   <rect class="bar" style="animation-delay:0.312s" x="431.5" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
   <rect class="bar" style="animation-delay:0.324s" x="447.1" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.36"/>
   <rect class="bar" style="animation-delay:0.336s" x="462.7" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
-  <rect class="bar" style="animation-delay:0.348s" x="478.3" y="209.8" width="12.6" height="6.2" rx="2" fill="url(#accent)" opacity="0.40"/>
+  <rect class="bar" style="animation-delay:0.348s" x="478.3" y="209.9" width="12.6" height="6.1" rx="2" fill="url(#accent)" opacity="0.40"/>
   <rect class="bar" style="animation-delay:0.360s" x="494.0" y="209.7" width="12.6" height="6.3" rx="2" fill="url(#accent)" opacity="0.40"/>
-  <rect class="bar" style="animation-delay:0.372s" x="509.6" y="206.0" width="12.6" height="10.0" rx="2" fill="url(#accent)" opacity="0.43"/>
-  <rect class="bar" style="animation-delay:0.384s" x="525.2" y="206.2" width="12.6" height="9.8" rx="2" fill="url(#accent)" opacity="0.42"/>
+  <rect class="bar" style="animation-delay:0.372s" x="509.6" y="206.1" width="12.6" height="9.9" rx="2" fill="url(#accent)" opacity="0.42"/>
+  <rect class="bar" style="animation-delay:0.384s" x="525.2" y="206.3" width="12.6" height="9.7" rx="2" fill="url(#accent)" opacity="0.42"/>
   <rect class="bar" style="animation-delay:0.396s" x="540.8" y="213.1" width="12.6" height="2.9" rx="2" fill="url(#accent)" opacity="0.37"/>
   <rect class="bar" style="animation-delay:0.408s" x="556.4" y="211.1" width="12.6" height="4.9" rx="2" fill="url(#accent)" opacity="0.39"/>
   <rect class="bar" style="animation-delay:0.420s" x="572.0" y="212.2" width="12.6" height="3.8" rx="2" fill="url(#accent)" opacity="0.38"/>
   <rect class="bar" style="animation-delay:0.432s" x="587.7" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
-  <rect class="bar" style="animation-delay:0.444s" x="603.3" y="197.9" width="12.6" height="18.1" rx="2" fill="url(#accent)" opacity="0.49"/>
-  <rect class="bar" style="animation-delay:0.456s" x="618.9" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.37"/>
+  <rect class="bar" style="animation-delay:0.444s" x="603.3" y="198.0" width="12.6" height="18.0" rx="2" fill="url(#accent)" opacity="0.49"/>
+  <rect class="bar" style="animation-delay:0.456s" x="618.9" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.36"/>
   <rect class="bar" style="animation-delay:0.468s" x="634.5" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
-  <rect class="bar" style="animation-delay:0.480s" x="650.1" y="204.4" width="12.6" height="11.6" rx="2" fill="url(#accent)" opacity="0.44"/>
-  <rect class="bar" style="animation-delay:0.492s" x="665.7" y="189.4" width="12.6" height="26.6" rx="2" fill="url(#accent)" opacity="0.55"/>
-  <rect class="bar" style="animation-delay:0.504s" x="681.3" y="195.2" width="12.6" height="20.8" rx="2" fill="url(#accent)" opacity="0.51"/>
-  <rect class="bar" style="animation-delay:0.516s" x="697.0" y="210.7" width="12.6" height="5.3" rx="2" fill="url(#accent)" opacity="0.39"/>
-  <rect class="bar" style="animation-delay:0.528s" x="712.6" y="203.5" width="12.6" height="12.5" rx="2" fill="url(#accent)" opacity="0.44"/>
+  <rect class="bar" style="animation-delay:0.480s" x="650.1" y="204.5" width="12.6" height="11.5" rx="2" fill="url(#accent)" opacity="0.44"/>
+  <rect class="bar" style="animation-delay:0.492s" x="665.7" y="189.5" width="12.6" height="26.5" rx="2" fill="url(#accent)" opacity="0.55"/>
+  <rect class="bar" style="animation-delay:0.504s" x="681.3" y="195.3" width="12.6" height="20.7" rx="2" fill="url(#accent)" opacity="0.51"/>
+  <rect class="bar" style="animation-delay:0.516s" x="697.0" y="210.8" width="12.6" height="5.2" rx="2" fill="url(#accent)" opacity="0.39"/>
+  <rect class="bar" style="animation-delay:0.528s" x="712.6" y="203.6" width="12.6" height="12.4" rx="2" fill="url(#accent)" opacity="0.44"/>
   <rect class="bar" style="animation-delay:0.540s" x="728.2" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
   <rect class="bar" style="animation-delay:0.552s" x="743.8" y="214.0" width="12.6" height="2.0" rx="2" fill="url(#accent)" opacity="0.35"/>
   <rect class="bar" style="animation-delay:0.564s" x="759.4" y="207.5" width="12.6" height="8.5" rx="2" fill="url(#accent)" opacity="0.41"/>
-  <rect class="bar" style="animation-delay:0.576s" x="775.0" y="158.2" width="12.6" height="57.8" rx="2" fill="url(#accent)" opacity="0.79"/>
-  <rect class="bar" style="animation-delay:0.588s" x="790.7" y="172.7" width="12.6" height="43.3" rx="2" fill="url(#accent)" opacity="0.68"/>
+  <rect class="bar" style="animation-delay:0.576s" x="775.0" y="158.5" width="12.6" height="57.5" rx="2" fill="url(#accent)" opacity="0.78"/>
+  <rect class="bar" style="animation-delay:0.588s" x="790.7" y="172.9" width="12.6" height="43.1" rx="2" fill="url(#accent)" opacity="0.68"/>
   <rect class="bar" style="animation-delay:0.600s" x="806.3" y="130.0" width="12.6" height="86.0" rx="2" fill="url(#accent)" opacity="1.00"/>
-  <rect class="bar" style="animation-delay:0.612s" x="821.9" y="184.3" width="12.6" height="31.7" rx="2" fill="url(#accent)" opacity="0.59"/>
+  <rect class="bar" style="animation-delay:0.612s" x="821.9" y="174.9" width="12.6" height="41.1" rx="2" fill="url(#accent)" opacity="0.66"/>
   <text x="24" y="236" class="label">Contribuciones por semana · últimos 12 meses</text>
-  <text x="836" y="236" class="label" text-anchor="end">Actualizado 2026-12-09</text>
+  <text x="836" y="236" class="label" text-anchor="end">Actualizado 2026-12-10</text>
 </svg>
